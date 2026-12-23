@@ -141,6 +141,10 @@ After editing the shell art: `rsvg-convert -w 1350 src/nokia6600.svg -o src/noki
 
 Set `RETROBIAN_HOME` to use another folder instead of `~/.retrobian`.
 
+## License
+
+GPL-3.0-or-later. See [LICENSE](LICENSE).
+
 ## Credits
 
 - [qembian](https://github.com/emgfc/qembian) made the Nokia 6600 board for QEMU, including the modem and the SIM card.
